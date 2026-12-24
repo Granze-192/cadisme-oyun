@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>CasinoVril</title>
+<meta name="description" content="Arkadaşlarınla gezdiğin 3 boyutlu Teksas gazinosu. Gerçek maçlar, yirmiden fazla oyun, kendi otel odan. Yalnızca oyun içi çip, gerçek para yok.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235a1220'/%3E%3Cpath d='M10 14h13l9 26 9-26h13L38 54H26z' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>/*STIL*/</style>
+</head>
+<body>
+<canvas id="c" tabindex="0" aria-label="CasinoVril 3 boyutlu gazino"></canvas>
+<div id="giris"><div>
+ <h1>Casino Vril</h1>
+ <p class="alt">Teksas'ın en yüksek gazinosu. Hesabını aç, odanı al, arkadaşlarını çağır.</p>
+ <section id="gHesap">
+  <form id="fHesap">
+   <label for="nick">Kullanıcı adı</label><input id="nick" maxlength="14" autocomplete="username" autocapitalize="off" spellcheck="false">
+   <label for="sifre">Şifre</label><input id="sifre" type="password" maxlength="60" autocomplete="current-password">
+   <button class="ana" id="bGiris" type="submit">Giriş yap</button>
+   <button id="bKayit" type="button">Yeni hesap aç</button>
+   <button id="bMisafir" type="button">Hesapsız dene</button>
+  </form>
+ </section>
+ <section id="gOda" hidden>
+  <div id="gAd"></div><p id="gBilgi"></p>
+  <form id="fOda">
+   <button class="ana" id="kur" type="button">Oda kur ve arkadaş çağır</button>
+   <div class="ikili"><input id="odakod" maxlength="5" placeholder="Oda kodu" aria-label="Oda kodu" autocapitalize="characters" autocomplete="off" style="text-transform:uppercase"><button id="katil" type="submit">Odaya katıl</button></div>
+   <button id="tek" type="button">Tek başıma gir</button>
+   <button id="bCikis" type="button" class="ince">Başka hesap</button>
+  </form>
+ </section>
+ <div id="mesaj" role="alert"></div>
+ <small>Buradaki çiplerin gerçek değeri yok, alınıp satılmaz. Gerçek kumarda uzun vadede hep kasa kazanır.</small>
+</div></div>
+<div id="oyun" hidden>
+ <div id="ust">
+  <div class="kart" id="cuzdan"><b id="cPara">0</b><div id="cAlt"><span id="cSev"></span><span id="cBilet"></span><span id="cKay"></span></div><div class="cubukB"><i id="cBar"></i></div></div>
+  <div class="kart" id="yerK"><b id="katY"></b><span id="saatY"></span></div>
+  <div class="kart" id="kotaK" hidden><span id="kotaS"></span>Kota<br><b id="kotaY"></b><div class="cubukB"><i id="kotaB"></i></div></div>
+  <nav id="araclar"><button id="bTasarim" class="ana" hidden>Odayı tasarla</button><button id="bKupon">Kuponlarım</button><button id="bRozet">Görevler</button><button id="bAv">Görünüm</button><button id="bEmote">Emote</button><button id="bArk">Arkadaşlar</button><button id="bAyar">Ayarlar</button></nav>
+ </div>
+ <div id="log"></div>
+ <input id="yaz" maxlength="90" placeholder="Mesaj yaz, Enter ile gönder" aria-label="Mesaj" hidden>
+ <button id="ipucu" hidden></button>
+ <div id="yardim">WASD yürü · Shift koş · Boşluk zıpla · E kullan<br>B emote · F it · Enter sohbet · K kupon · J görev · C görünüm</div>
+ <div id="cubuk" hidden><i></i></div>
+ <div id="dokun" hidden><button id="dSoh">Yaz</button><button id="dEm">Emote</button><button id="dIt">İt</button><button id="dZip" class="ana">Zıpla</button></div>
+ <div id="elk" hidden></div>
+ <section id="panel" hidden><header><h2 id="pbas"></h2><button id="pkapat">Kapat</button></header><div id="pic"></div></section>
+</div>
+<div id="perde"></div><div id="duyuru" aria-live="polite"></div><div id="yukle">Işıklar yanıyor...</div>
+<script>/*KOD*/</script>
+</body>
+</html>

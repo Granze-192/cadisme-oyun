@@ -1,0 +1,1 @@
+{"name":"casinovril","private":true,"type":"module","scripts":{"derle":"node derle.mjs","oran":"node test-oran.mjs"},"dependencies":{"three":"0.170.0","peerjs":"1.5.5"},"devDependencies":{"esbuild":"0.28.2"}}
